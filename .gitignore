@@ -168,10 +168,6 @@ e2etests/blob-report/
 /.claude/
 /.idea/
 /.impeccable/
-/MEMORY.md
-/AGENTS.md
-/CLAUDE.md
-/skills-lock.json
 /install-plugins.sh
 /package-lock.json
 /*.pdf
