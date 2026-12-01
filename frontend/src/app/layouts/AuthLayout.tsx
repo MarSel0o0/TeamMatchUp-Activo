@@ -3,6 +3,7 @@ import { Suspense } from 'react';
 import { Link, useLocation, useOutlet } from 'react-router-dom';
 import { BrandMark } from '@/shared/components/BrandMark';
 import { Working } from '@/shared/components/States';
+import { RiotLegalNotice } from '@/shared/components/RiotLegalNotice';
 import { ThemeToggle } from '@/shared/components/ThemeToggle';
 import { EASE_OUT, rise, stagger } from '@/shared/motion/presets';
 import { LOADING_TEXT, REREAD_TEXT } from '@/shared/utils/copy';
@@ -90,6 +91,7 @@ export function AuthLayout() {
               </motion.div>
             </AnimatePresence>
           </div>
+          <RiotLegalNotice />
         </div>
       </section>
     </div>

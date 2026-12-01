@@ -9,6 +9,7 @@ import { intersectBlocks, toBlock } from '@/domain/availability';
 import { GAME_LIST } from '@/domain/games';
 import type { TimeBlock, WeekDay } from '@/domain/types';
 import { ButtonLink } from '@/shared/components/AppButton';
+import { RiotLegalNotice } from '@/shared/components/RiotLegalNotice';
 import { BrandMark } from '@/shared/components/BrandMark';
 import { DemoTag } from '@/shared/components/DemoTag';
 import { HoursSheet } from '@/shared/components/HoursSheet';
@@ -233,6 +234,7 @@ export default function LandingPage() {
           <span className="note note--faint">Proyecto académico.</span>
           {env.useMockApi ? <DemoTag /> : null}
         </span>
+        <RiotLegalNotice />
       </footer>
     </div>
   );

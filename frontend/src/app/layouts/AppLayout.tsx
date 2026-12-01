@@ -10,6 +10,7 @@ import { DemoTag } from '@/shared/components/DemoTag';
 import { Icon } from '@/shared/components/Icon';
 import { IconButton } from '@/shared/components/IconButton';
 import { Monogram } from '@/shared/components/Monogram';
+import { RiotLegalNotice } from '@/shared/components/RiotLegalNotice';
 import { Spinner } from '@/shared/components/Spinner';
 import { Working } from '@/shared/components/States';
 import { ThemeToggle } from '@/shared/components/ThemeToggle';
@@ -217,6 +218,7 @@ export function AppLayout() {
       <footer className="shell__foot">
         <span className="label">TeamMatchUp · 2026</span>
         {env.useMockApi ? <DemoTag /> : null}
+        <RiotLegalNotice />
       </footer>
     </div>
   );

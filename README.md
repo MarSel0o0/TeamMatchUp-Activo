@@ -290,7 +290,7 @@ Plantilla completa y sin secretos en [`backend/.env.example`](backend/.env.examp
 | `JWT_SECRET` | Sí | Secreto de firma de la sesión. En producción no se admite el valor de desarrollo: genera uno con `openssl rand -hex 32` |
 | `STEAM_API_KEY` | No | Clave de la API web de Steam (habilita «Verificar con Steam») |
 | `PUBLIC_URL` | Si hay `STEAM_API_KEY` | Dirección con que el navegador abre la instancia, sin barra final; `https` en producción |
-| `RIOT_API_KEY` | No | Clave de desarrollo de Riot Games (habilita «Verificar con Riot Games»; caduca cada 24 h) |
+| `RIOT_API_KEY` | No | Clave de desarrollo de Riot Games (habilita «Verificar con datos de Riot Games»; caduca cada 24 h) |
 | `LEETIFY_API_KEY` | No | Clave de Leetify; sin ella se consulta igual, con límites más bajos |
 
 Todas las colecciones llevan el prefijo `tmu_` en todos los entornos, para convivir con otros
@@ -545,6 +545,12 @@ por ahora, intenta más tarde») sin cerrar la sesión ni perder datos. Para ren
    `pm2 restart reactivoActivo-7041`.
 
 Los desafíos abiertos que aún no cumplen 10 minutos siguen vigentes.
+
+> **Aviso legal de Riot.** TeamMatchUp no está respaldado por Riot Games. El aviso exigido por Riot
+> («TeamMatchUp isn't endorsed by Riot Games…») va en el pie de la portada, de la puerta de entrada y de
+> la aplicación (`frontend/src/shared/components/RiotLegalNotice.tsx`). La clave de desarrollo es solo
+> para el prototipo: para abrir el servicio a la comunidad hace falta una clave de producto aprobada
+> por Riot.
 
 > Rainbow Six Siege no tiene integración real: sus cuentas usan siempre datos simulados y
 > etiquetados.

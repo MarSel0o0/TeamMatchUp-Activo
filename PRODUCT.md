@@ -41,7 +41,7 @@ concreto. El uso real ocurre de noche y en fines de semana, frente al mismo moni
 donde juega, muchas veces con el juego abierto al lado.
 
 El rango cambia con el tiempo, así que la plataforma lo reobtiene de forma periódica
-desde APIs públicas o scraping de sitios de estadísticas, y conserva el historial de
+desde las APIs oficiales de cada juego (Riot Games, Steam y Leetify) y conserva el historial de
 variación además del valor vigente.
 
 ## Capabilities and Constraints

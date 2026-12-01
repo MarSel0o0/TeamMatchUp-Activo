@@ -54,7 +54,13 @@ export const STEAM_NOTICES = {
 export const LEETIFY_PRIVACY_TEXT = 'Tu rango Premier se obtiene de Leetify con tu SteamID64';
 
 /** Verificación con Riot Games (spec 014, RF-2, RF-7, RF-13, RF-27, RF-39 a RF-42, RF-53, RF-54). */
-export const RIOT_VERIFY_LABEL = 'Verificar con Riot Games';
+export const RIOT_VERIFY_LABEL = 'Verificar con datos de Riot Games';
+/**
+ * Aviso legal de Riot Games (condiciones de uso de la API): TeamMatchUp no está respaldado por Riot.
+ * En inglés porque es la redacción que Riot pide; se muestra con `lang="en"`.
+ */
+export const RIOT_LEGAL_NOTICE =
+  "TeamMatchUp isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.";
 /** RF-42: en modo simulado el botón se ve desactivado con este texto. */
 export const RIOT_MOCK_DISABLED_TEXT = 'No disponible en modo de demostración';
 /** RF-41: texto junto a «Resincronizar» de una cuenta de LoL verificada con Riot Games. */

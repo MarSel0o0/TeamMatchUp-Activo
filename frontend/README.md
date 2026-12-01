@@ -48,7 +48,7 @@ verificada) se muestra con la etiqueta «Datos de demostración».
    aplicación exige sesión iniciada.
 3. **Inicio** (`/inicio`) — resumen del jugador al entrar.
 4. **Configuración del perfil** (`/configuracion`) — ficha, vinculación de cuentas de juego
-   (con «Verificar con Steam» y «Verificar con Riot Games» cuando el servidor tiene la clave) y
+   (con «Verificar con Steam» y «Verificar con datos de Riot Games» cuando el servidor tiene la clave) y
    grilla de disponibilidad semanal (se pinta arrastrando el mouse).
 5. **Perfil** (`/perfil`) — cuentas vinculadas, rango vigente, evolución del rango e historial
    de partidas. El cambio entre juegos ocurre **sin recargar la página**: solo se relanza la

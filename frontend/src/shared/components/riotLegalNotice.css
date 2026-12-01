@@ -1,0 +1,17 @@
+/* Aviso legal de Riot Games: párrafo corto al pie de la página. Solo tokens. */
+.riot-legal {
+  max-width: 68ch;
+  margin: 0;
+  text-wrap: pretty;
+}
+
+/* Dentro de un pie en fila, ocupa su propia línea. */
+.shell__foot .riot-legal,
+.landing__foot .riot-legal {
+  flex-basis: 100%;
+}
+
+/* En la puerta de entrada va bajo el formulario. */
+.gate__shell .riot-legal {
+  margin-top: var(--s4);
+}
